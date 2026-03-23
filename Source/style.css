@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+nav{
+    flex: 1;
+    text-align: right;
+}
+nav ul{
+   display: inline-block;                   /* --> inline block occupies space for only the word*/
+   list-style-type: none;
+}
+nav li{
+    display: inline-block;
+    margin-right: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+p{
+    color: #555;
+}
+.container{
+    max-width: 1300px;                /*It will not go beyond this width*/
+    margin: auto;                       /* It will be at center */
+   padding-left: 25px;    
+   padding-right: 25px;   
+}                     
+
+.nav-bar{
+    background-color:lightgray;
+    padding: 15px;
+}
+.nav-bar :hover{
+    color:red;
+}
+.searchbar{
+    text-align: center;
+}
+input {
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 500px;
+}
+.hero {
+    display: flex;
+    justify-content: space-between; /* pushes image right */
+    align-items: center;
+    padding: 50px;
+}
+
+.hero img {
+    width: 700px; /* adjust size */
+}
+.button {
+    padding: 12px 25px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.contact{
+    margin: 20px;
+    background-color: black;
+    color: white;
+}
+
